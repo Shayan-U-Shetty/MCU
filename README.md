@@ -1,2 +1,2 @@
 # MCU
-MARVEL Studios
+MARVEL STUDIO
